@@ -15,6 +15,3 @@
  - [CdU007 - Gerenciar Atividades Extraclasse](./CdU007-GerenciarAtividadesExtraclasse)
  - [CdU008 - Visualizar Timeline Conselho de Classe](./CdU008-VisualizarTimelineConselhoDeClasse)
  - [CdU0010 - Importar Desempenho de Turma](./CdU0010-ImportarDesempenhodeTurma)
-
-# Documentação de Implantação
-[Implantação](./implantacao)  
