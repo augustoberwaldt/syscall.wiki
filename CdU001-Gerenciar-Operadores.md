@@ -1,7 +1,7 @@
 # CdU001 - Gerenciar Operadores
 
-**Resumo**: Esse caso de uso tem por objetivo gerenciar o os operadores do Sistema.  
-**Tipo**: Concreto / Abstrato  
+**Resumo**: Esse caso de uso tem por objetivo gerenciar  os operadores do Sistema.  
+**Tipo**: Concreto
 **Atores**:  
  - *Primário*: Administrador  
 
