@@ -6,5 +6,5 @@
  - [Requisitos Não Funcionais](./requisitos_nao_funcionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Exemplo 1](./CdU001-Gerenciar-Operadores)
+ - [CdU001 - Gerenciar Operadores](./CdU001-Gerenciar-Operadores)
 
