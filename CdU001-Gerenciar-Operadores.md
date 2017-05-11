@@ -11,7 +11,6 @@ P1. O ator solicita cadastrar Novo operador no Sistema.
 P2. O sistema apresenta tela de cadastro de operador  . ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
 P3. O ator preenche os campos do formulário   
 P4. Ator salva os dados do formulário.
-
 P5. Sistema mostra mensagem de cadastrado com sucesso.
 
 ## Fluxos Alternativos:  
