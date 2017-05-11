@@ -3,8 +3,7 @@
 **Resumo**: Esse caso de uso tem por objetivo gerenciar o os operadores do Sistema.  
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
- - *Primário*: Definir o ator primário  
- - *Secundário*: Adimistrador 
+ - *Primário*: Adimistrador  
 
 ## Fluxo Principal de Eventos:
 P1. O ator solicita alguma coisa.  
