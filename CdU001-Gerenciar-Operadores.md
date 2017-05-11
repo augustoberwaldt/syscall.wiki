@@ -8,7 +8,7 @@
 
 ## Fluxo Principal de Eventos:
 P1. O ator solicita cadastrar Novo operador no Sistema.  
-P2. O sistema apresenta tela de cadastro de operador  . ([IV001](http://syscall.herokuapp.com/prototypes/chamados.html), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
+P2. O sistema apresenta tela de cadastro de operador  . ([IV001](http://syscall.herokuapp.com/prototypes/usuario_cadastrar.html), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
 P3. O ator preenche os campos do formulário.     
 P4. Ator clica no botão salvar.    
 P5. Sistema mostra mensagem de cadastrado com sucesso.
