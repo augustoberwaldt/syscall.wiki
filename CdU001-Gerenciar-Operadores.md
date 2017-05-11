@@ -17,7 +17,7 @@ P5. Sistema mostra mensagem de cadastrado com sucesso.
 
 <a name="a1"/>    
 
-### A1 Voltar para Tela de Listagem Operadores  
+### A1 Voltar para tela de listagem de operadores  
 A1.1. Passo do fluxo alternativo.  
 A1.2. Passo do fluxo alternativo.  
 A1.3. Passo do fluxo alternativo.  
