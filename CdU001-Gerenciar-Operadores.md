@@ -1,10 +1,10 @@
-# CdU001 - Especificação do Caso de Uso
+# CdU001 - Gerenciar Operadores
 
-**Resumo**: resumo do caso de uso.  
+**Resumo**: Esse caso de uso tem por objetivo gerenciar o os operadores do Sistema.  
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
  - *Primário*: Definir o ator primário  
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Secundário*: Adimistrador 
 
 ## Fluxo Principal de Eventos:
 P1. O ator solicita alguma coisa.  
