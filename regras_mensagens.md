@@ -5,7 +5,8 @@
 
 ### RNG001 - Gerenciar Operadores. ([Cdu001](./CdU001-Gerenciar-Operadores))  
 
-O único usuário que pode registrar e visualizar as informações privadas específicas do atendimentos psicológicos é o psicólogo.
+Gerenciar Operadores ....
+
 A descrição da regra pode ser feita em linguagem natural e obedecendo tipicamente uma tabela de decisão ou um padrão como: se lista_de_condições, então lista_de_ações. 
 ### RNG002  
 A descrição da regra ... 
@@ -18,4 +19,4 @@ A descrição da regra ...
 ### MSG001:  
 Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
 ### MSG002:  
-Dados salvos com successo ! (Notificação)
+Dados salvos com successo ! (**Notificação**)
