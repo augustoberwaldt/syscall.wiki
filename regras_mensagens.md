@@ -5,11 +5,12 @@
 
 ### RNG001 - Cadastrar Operador. ([Cdu001](./CdU001-Gerenciar-Operadores))  
 
-Gerenciar Operadores ....
+O cadastro de Operador no sistema só pode ser feito pelo Operador Administrador sendo primeiro  administrador cadastrado diretamente no banco de dados.
 
-A descrição da regra pode ser feita em linguagem natural e obedecendo tipicamente uma tabela de decisão ou um padrão como: se lista_de_condições, então lista_de_ações. 
-### RNG002  
-A descrição da regra ... 
+### RNG002 - Excluir Operador. ([Cdu001](./CdU001-Gerenciar-Operadores))  
+ 
+O único operador que pode deletar um operador e o operador Administrador.
+ 
 
 ***
 
