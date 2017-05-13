@@ -42,7 +42,11 @@ No formulário de cadastro sistema deve validar se o  email informado já existe
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
-### MSG001:  
 Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
-### MSG002:  
+### MSG001:  
 Dados salvos com successo ! (**Notificação**)
+### MSG002:  
+Erro  a o salvar os dados ! (**Error**)
+### MSG003:  
+Nenhum registro encontrado para os para essa busca (**Alerta**)
+
