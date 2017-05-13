@@ -24,6 +24,17 @@ Listagem de operadores deve ser ordenado por Nome de operador.
  
 Na listagem de operadores deve haver filtros  pelos campos de Email e Status.
 
+### RNG006 - Cadastro de Operadores . ([Cdu001](./CdU001-Gerenciar-Operadores))  
+ 
+No formulário de cadastro  o campos clientes de puxar um combo com os clientes cadastrados.
+
+
+### RNG007 - Cadastro de Operadores . ([Cdu001](./CdU001-Gerenciar-Operadores))  
+ 
+No formulário de cadastro  todos campos são obrigatorios.
+
+
+
 ***
 
 ## 2. Mensagens do Sistema  
