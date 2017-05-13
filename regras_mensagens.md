@@ -31,9 +31,11 @@ No formulário de cadastro  o campos clientes de puxar um combo com os clientes 
 
 ### RNG007 - Cadastro de Operadores . ([Cdu001](./CdU001-Gerenciar-Operadores))  
  
-No formulário de cadastro  todos campos são obrigatorios.
+No formulário de cadastro  todos campos são obrigatórios.
 
-
+### RNG008 - Cadastro de Operadores . ([Cdu001](./CdU001-Gerenciar-Operadores))  
+ 
+No formulário de cadastro sistema deve validar se o  email informado já existe um operador com o mesmo email.
 
 ***
 
