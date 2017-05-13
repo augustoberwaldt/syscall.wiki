@@ -12,6 +12,11 @@ O cadastro de Operador no sistema só pode ser feito pelo Operador Administrador
 O único operador que pode deletar um operador e o operador Administrador.
  
 
+### RNG003 - Notificar Operador . ([Cdu001](./CdU001-Gerenciar-Operadores))  
+ 
+O operador será notificado que foi criado um cadastro no sistema  e recebera um Email.
+ 
+
 ***
 
 ## 2. Mensagens do Sistema  
