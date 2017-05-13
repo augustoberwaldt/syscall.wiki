@@ -15,6 +15,10 @@ O único operador que pode deletar um operador e o operador Administrador.
 ### RNG003 - Notificar Operador . ([Cdu001](./CdU001-Gerenciar-Operadores))  
  
 O operador será notificado que foi criado um cadastro no sistema  e recebera um Email.
+
+### RNG004 - Listagem de Operadores . ([Cdu001](./CdU001-Gerenciar-Operadores))  
+ 
+Listagem de operadores deve ser ordenado por Nome de operador.
  
 
 ***
