@@ -6,8 +6,8 @@
 ## 2. Definições
 <sub> _Este documento apresenta apenas um grupo de conceitos gerais._ </sub>  
 
-### Conceito 1  
-Breve definição do conceito e lista de sinônimos. Se disponível, acrescente referências.  
+### Operadores  
+Usuários do Sistema
 
-### Conceito 2  
-Breve definição do conceito e lista de sinônimos. Se disponível, acrescente referências.
+### SYSCALL  
+Sistema de chamados
