@@ -43,6 +43,8 @@ A navegação das telas ficara localizada no menu lateral esquerdo. na areá pri
 ## Padrões
   Será utilizado o padrão de Internacionalização (**I18n**) na aplicação.
 
-## Documentação do sistema
-<sub> _Defina aqui os requisitos para a documentação online do sistema, sistemas de ajuda e sobre o sistema, novidades, etc. Defina o que é esperado de documentação e quem será responsável por cria-la._ </sub>  
+## Segurança
+### 1.1 (RNF005) Padrão de autenticação.
+O sistema deve ter autenticação e autorização através de usuários cadastrado no banco de dados com senhas criptografadas.
+O sistema vai utilizar o padrão de autenticação [Spring Security](https://projects.spring.io/spring-security/)
 
