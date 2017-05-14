@@ -10,7 +10,8 @@
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
 
 ## Suportabilidade
-<sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
+###(RNF002) Navegadores
+O sistema deve ser compatível com os seguintes navegadores: Google Chrome, versão 58.0.3029.81 e Mozilla Firefox versão 53.0.2.
 
 ## Interfaces com Usuário
 ### 1.1 (RNF002) Padrão  de interface
