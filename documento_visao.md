@@ -6,7 +6,7 @@ A visão do sistema documenta o ambiente geral de processos desenvolvidos para o
 O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
 ## 2. Descrição do Problema  
-- o problema de gerenciar os Atendimentos (chamados) da empresa.
+- O problema de gerenciar os Atendimentos (chamados) da empresa.
 - Afeta os colaboradores da empresa, e seu impacto é a dificuldade em gerenciar os chamados abertos pelos clientes da empresa.  
 - Uma solução de sucesso seria uma aplicação que  gerencia-se todo processo de atendimento de um chamado, ajudando os colaboradores da empresa a realizar um melhor controle dos atendimento junto aos clientes.
 
