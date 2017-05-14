@@ -22,17 +22,14 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
    - **Responsabilidades**: Responsável por realizar a analise e o desenvolvimento do sistema.
 
 ## 4. Descrição do Produto  
-<sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
 
-```
- Para **CONSUMIDOR FINAL**  
- Que **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE**  
- O **NOME DO PRODUTO**  
- É UM **CATEGORIA DO PRODUTO**  
- Que **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?**  
- Ao contrário **CONCORRENTES NO MERCADO**  
- Nosso produto **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  
-```
+ - Para os colaboradores da empresa Moovin Plataforma E-commerce  
+ Que necessitam de um produto que gerencie os atendimentos dos clientes da empresa, para melhorar atender seus clientes
+ dando maior agilidade no processo de atendimento da empresa. 
+ - O Sistema de Chamados  (Syscall)  
+ - É um sistema de informação de gestão atendimentos
+ -  Que tem como principal benefício oferecer recursos para gerenciar os atendimentos abertos pelos clientes ; 
+ - Ao contrário de outros softwares, como  Acelerato ou Tomticket, o sistema visa  um sistema com foco no processo de gerecimento de chamados, diferente dos concorrentes que abrangem outros processo junto com o  processo de chamado.   
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
