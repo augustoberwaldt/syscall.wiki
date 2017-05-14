@@ -50,11 +50,11 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 ### Hardware
 Computador desktop ou notebook com:
 
-Processador: Core i3 2.30 Ghz ou superior
-Tela de 14" ou acima com resolução a partir de 1024 x 768
-Memória RAM de 4GB
-HD a partir de 500GB
-Placa de vídeo integrada
+Processador: Core i3 2.30 Ghz ou superior   
+Tela de 14" ou acima com resolução a partir de 1024 x 768   
+Memória RAM de 4GB   
+HD a partir de 500GB   
+Placa de vídeo integrada    
 Placa de rede / wireless;
 
 
