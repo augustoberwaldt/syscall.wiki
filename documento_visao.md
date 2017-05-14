@@ -69,6 +69,7 @@ Placa de rede / wireless;
  - Gerenciador de dependências [Maven](https://maven.apache.org/)
  - Ferramenta de gerenciamento de versionamento  [Git](https://git-scm.com/)      
  - Banco de dados de desenvolvimento [H2](http://www.h2database.com)    
+- [IDE](https://pt.wikipedia.org/wiki/Ambiente_de_desenvolvimento_integrado) utilizado  [IntelliJ IDEA](https://www.jetbrains.com/idea/) ou [STS](https://spring.io/tools)   
 
 ## 7. Restrições  
  
