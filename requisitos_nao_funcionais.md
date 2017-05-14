@@ -22,29 +22,14 @@ O padrão  de interface  adotado foi o padrão do template [Dashgum](http://blac
 O sistema será divido em 3 áreas : menu lateral esquerdo, areá principal, e topo.
 A navegação das telas ficara localizada no menu lateral esquerdo. na areá principal ficara todo conteúdo da pagina navegada, na areá do topo ficara o botão de sair do sistema.
 
-## Consistência das Interfaces com Usuário
-<sub> _Defina aqui como habilitar os usuários a predizer o que irá acontecer através da definição de controle de navegação, tamanhos e formatos das telas, locais para entrada e apresentação de dados, etc._ </sub>  
 
-## Interfaces com Sistemas Externos
-<sub> _Defina aqui se existem sistemas externos no qual o sistema em desenvolvimento deve se comunicar. Inclua as restrições entre estes sistemas como o formato em que os dados serão transportados de um para outro, a definição do protocolo de comunicação, etc. Defina aqui a interface que cada sistema irá fornecer (formato de dados)._ </sub>  
 
-## Interfaces de Hardware
-<sub> _Defina aqui se existe alguma interface de hardware necessária para o sistema, incluindo a estrutura lógica local, endereços físicos, comportamento esperado, etc._ </sub>  
+## 4 Padrões
+### 4.1 (RNF004) Padrão  de Internacionalização
+Será utilizado o padrão de Internacionalização (**I18n**) na aplicação.
 
-## Interfaces de Comunicação
-<sub> _Descreva aqui qualquer interface de comunicação com outros sistemas como LAN (Local Area Network), dispositivos de serviços remotos, etc._ </sub>  
-
-## Licenciamento
-<sub> _Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir._ </sub>  
-
-## Legal
-<sub> _Defina aqui todas as restrições legais, garantias, declarações de propriedades e patentes, marcas registradas, logos ou questões de adequações que o software deve possuir._ </sub>  
-
-## Padrões
-  Será utilizado o padrão de Internacionalização (**I18n**) na aplicação.
-
-## Segurança
-### 1.1 (RNF005) Padrão de autenticação.
+## 5 Segurança
+### 5.1 (RNF005) Padrão de autenticação.
 O sistema deve ter autenticação e autorização através de usuários cadastrado no banco de dados com senhas criptografadas.
 O sistema vai utilizar o padrão de autenticação [Spring Security](https://projects.spring.io/spring-security/)
 
