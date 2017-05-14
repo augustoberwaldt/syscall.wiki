@@ -17,7 +17,7 @@ O padrão  de interface  adotado foi o padrão do template () , que utiliza-se d
 
 
 ## Padrão de Navegação e Leiaute
-O sistema será divido em 3 áreas menu lateral esquerdo, areá principal, e topo.
+O sistema será divido em 3 áreas : menu lateral esquerdo, areá principal, e topo.
 A navegação das telas ficara localizada no menu lateral esquerdo. na areá principal ficara todo conteúdo da pagina navegada, na areá do topo ficara o botão de sair do sistema.
 
 ## Consistência das Interfaces com Usuário
