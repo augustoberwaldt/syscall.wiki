@@ -74,14 +74,18 @@ Placa de rede / wireless;
 ## 7. Restrições  
  
 **Funcionais/Negócio** 
-- Relacionar as restrições funcionais do sistema. (Ex.: “O sistema não deve permitir a visualização dos dados cadastrais do cliente, caso a declaração esteja cancelada, ou o usuário não pertença à unidade de arquivamento dos fornecedores.”)  
+
+ - O sistema não deve permitir que outros operadores visualizem seus dados, ou alterem eles.
+ - O sistema não deve permitir mais que 5 tentativas  de login com erro de autenticação.
 
 **Tecnológicas**      
 - Sistema será suportado pelos navegadores Firefox, Chrome e Internet Explorer 8.
+- Sistema será adaptável diferentes tipos de resolução.
 
 **Operacionais**
- - Relacionar as restrições operacionais do sistema; mapeamento de Perfil por Funcionalidade. (Ex.: “As bases de assunto e as tabelas de domínio devem estar devidamente criadas no ambiente XPTO para permitir a correta execução do sistema; a funcionalidade XPTO02 só é permitida para o perfil X.”)_
- 
+
+ - O sistema deve realizar a criação do banco de dados no momento do build da aplicação no servidor de desenvolvimento.   
+ - Banco  de dados da aplicação já deve estar criado no ambiente de produção.
 
 
 
