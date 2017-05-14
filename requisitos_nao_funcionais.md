@@ -18,6 +18,7 @@ O padrão  de interface  adotado foi o padrão do template [Dashgum](http://blac
 
 
 ## Padrão de Navegação e Leiaute
+### 1.1 (RNF003) Padrão  de áreas
 O sistema será divido em 3 áreas : menu lateral esquerdo, areá principal, e topo.
 A navegação das telas ficara localizada no menu lateral esquerdo. na areá principal ficara todo conteúdo da pagina navegada, na areá do topo ficara o botão de sair do sistema.
 
