@@ -64,7 +64,11 @@ Placa de rede / wireless;
  - Linguagem de Programação [javascript](https://pt.wikipedia.org/wiki/JavaScript)   
  - Folhas de estilos [Css](https://pt.wikipedia.org/wiki/Cascading_Style_Sheets)   
  - Um repositório de arquivos no [Github](https://github.com/)   
- - Provedor de aplicação em nuvem [Heroku] (https://www.heroku.com/)   
+ - Provedor de aplicação em nuvem [Heroku](https://www.heroku.com/)
+ - Framework de Testes  [fluentlenium](http://fluentlenium.org/)
+ - Gerenciador de dependências [Maven](https://maven.apache.org/)
+ - Ferramenta de gerenciamento de versionamento  [Git](https://git-scm.com/)    
+
 ## 7. Restrições  
  
 **Funcionais/Negócio** - Relacionar as restrições funcionais do sistema. (Ex.: “O sistema não deve permitir a visualização dos dados cadastrais do cliente, caso a declaração esteja cancelada, ou o usuário não pertença à unidade de arquivamento dos fornecedores.”)  
