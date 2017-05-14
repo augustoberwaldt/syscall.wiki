@@ -58,7 +58,12 @@ Placa de vídeo integrada
 Placa de rede / wireless;    
 
 ### Software
-
+ - Linguagem de Programação Java versão 1.8 
+ - Framework de desenvolvimento [Spring boot](https://projects.spring.io/spring-boot/)   
+ - Linguagem de Marcação [HTML](https://pt.wikipedia.org/wiki/HTML) e [XML](https://pt.wikipedia.org/wiki/XML)   
+ - Linguagem de Programação [javascript](https://pt.wikipedia.org/wiki/JavaScript)   
+ - Folhas de estilos [Css](https://pt.wikipedia.org/wiki/Cascading_Style_Sheets)    
+  
 ## 7. Restrições  
  
 **Funcionais/Negócio** - Relacionar as restrições funcionais do sistema. (Ex.: “O sistema não deve permitir a visualização dos dados cadastrais do cliente, caso a declaração esteja cancelada, ou o usuário não pertença à unidade de arquivamento dos fornecedores.”)  
