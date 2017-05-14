@@ -3,23 +3,22 @@
 ## Usabilidade  
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
 
-## Confiabilidade
-<sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
+
 
 ## Performance  
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
 
-## Suportabilidade
-###(RNF002) Navegadores
+## 1. Suportabilidade
+### 1.1 (RNF001) Navegadores
 O sistema deve ser compatível com os seguintes navegadores: Google Chrome, versão 58.0.3029.81 e Mozilla Firefox versão 53.0.2.
 
-## Interfaces com Usuário
-### 1.1 (RNF002) Padrão  de interface
+## 2. Interfaces com Usuário
+### 2.1 (RNF002) Padrão  de interface
 O padrão  de interface  adotado foi o padrão do template [Dashgum](http://blacktie.co/2014/07/dashgum-free-dashboard/) , que utiliza-se de componentes do framework [Bootstrap](http://getbootstrap.com/).
 
 
-## Padrão de Navegação e Leiaute
-### 1.1 (RNF003) Padrão  de áreas
+## 3.0 Padrão de Navegação e Leiaute
+### 3.1 (RNF003) Padrão  de áreas
 O sistema será divido em 3 áreas : menu lateral esquerdo, areá principal, e topo.
 A navegação das telas ficara localizada no menu lateral esquerdo. na areá principal ficara todo conteúdo da pagina navegada, na areá do topo ficara o botão de sair do sistema.
 
