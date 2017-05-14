@@ -11,13 +11,13 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 ## 3. Definição das Partes Interessadas  
 
 ### Cliente  
- 1. **Nome**: Moovin Plataforma de E-commerce  
+ 1. **Nome**: Moovin Plataforma de E-commerce .   
    - **Descrição**:Empresa com foco em desenvolvimento de plataforma de e-commerce   
-   - **Responsabilidades**: 
+   - **Responsabilidades**:  Empresa será responsável por fornecer as informações necessárias para o desenvolvimento da solução , bem como acompanhar o desenvolvimento da solução proposta por esse documento. 
 
 ### Time de Desenvolvimento
 
- 1. **Nome**: Augusto Berwaldt
+ 1. **Nome**: Augusto Berwaldt.
    - **Descrição**: Aluno do curso de Analise e Desenvolvimento de Sistema do IFRS campus canoas.  
    - **Responsabilidades**: Responsável por realizar a analise e o desenvolvimento do sistema.
 
