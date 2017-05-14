@@ -75,6 +75,7 @@ Placa de rede / wireless;
  
 **Funcionais/Negócio** 
 - Relacionar as restrições funcionais do sistema. (Ex.: “O sistema não deve permitir a visualização dos dados cadastrais do cliente, caso a declaração esteja cancelada, ou o usuário não pertença à unidade de arquivamento dos fornecedores.”)  
+
 **Tecnológicas**      
 - Sistema será suportado pelos navegadores Firefox, Chrome e Internet Explorer 8.
 
