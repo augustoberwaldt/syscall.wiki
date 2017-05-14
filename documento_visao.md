@@ -67,7 +67,8 @@ Placa de rede / wireless;
  - Provedor de aplicação em nuvem [Heroku](https://www.heroku.com/)
  - Framework de Testes  [fluentlenium](http://fluentlenium.org/)
  - Gerenciador de dependências [Maven](https://maven.apache.org/)
- - Ferramenta de gerenciamento de versionamento  [Git](https://git-scm.com/)    
+ - Ferramenta de gerenciamento de versionamento  [Git](https://git-scm.com/)      
+ - Banco de dados de desenvolvimento [H2](http://www.h2database.com)    
 
 ## 7. Restrições  
  
