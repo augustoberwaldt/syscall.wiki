@@ -13,7 +13,7 @@
 <sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
 
 ## Interfaces com Usuário
-O padrão  de interface  adotado foi o padrão do template ([Dashgum] (http://blacktie.co/2014/07/dashgum-free-dashboard/)) , que utiliza-se de componentes do framework bootsrap
+O padrão  de interface  adotado foi o padrão do template [Dashgum](http://blacktie.co/2014/07/dashgum-free-dashboard/) , que utiliza-se de componentes do framework bootsrap
 
 
 ## Padrão de Navegação e Leiaute
