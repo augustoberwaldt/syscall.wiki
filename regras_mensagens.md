@@ -49,4 +49,6 @@ Dados salvos com successo ! (**Notificação**)
 Erro  a o salvar os dados ! (**Error**)
 ### MSG003:  
 Nenhum registro encontrado para essa busca (**Alerta**)
+### MSG004:  
+Tem certeza que deseja excluir esse registro ? (**Confirmação**)
 
