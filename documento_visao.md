@@ -57,7 +57,7 @@ HD a partir de 500GB
 Placa de vídeo integrada    
 Placa de rede / wireless;    
 
-### Hardware
+### Software
 
 ## 7. Restrições  
  
