@@ -41,6 +41,10 @@ No formulário de cadastro sistema deve validar se o  email informado já existe
  
 No formulário de cadastro um operador pode pertencer a mais de um cliente.
 
+### RNG010 - Listagem de Operadores . ([Cdu001](./CdU001-Gerenciar-Operadores))  
+ 
+Na listagem de operadores caso retorne mais de 30 resultados, deve ter paginação.
+
 ***
 
 ## 2. Mensagens do Sistema  
