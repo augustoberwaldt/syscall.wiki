@@ -37,6 +37,10 @@ No formulário de cadastro  todos campos são obrigatórios.
  
 No formulário de cadastro sistema deve validar se o  email informado já existe um operador com o mesmo email.
 
+### RNG009 - Cadastro de Operadores . ([Cdu001](./CdU001-Gerenciar-Operadores))  
+ 
+No formulário de cadastro um operador pode pertencer a mais de um cliente.
+
 ***
 
 ## 2. Mensagens do Sistema  
