@@ -17,7 +17,7 @@ O sistema deve ser compatível com os seguintes navegadores: Google Chrome, vers
 O padrão  de interface  adotado foi o padrão do template [Dashgum](http://blacktie.co/2014/07/dashgum-free-dashboard/) , que utiliza-se de componentes do framework [Bootstrap](http://getbootstrap.com/).
 
 
-## 3 Padrão de Navegação e Leiaute
+## 3. Padrão de Navegação e Leiaute
 ### 3.1 (RNF003) Padrão  de áreas
 O sistema será divido em 3 áreas : menu lateral esquerdo, areá principal, e topo.
 A navegação das telas ficara localizada no menu lateral esquerdo. na areá principal ficara todo conteúdo da pagina navegada, na areá do topo ficara o botão de sair do sistema.
