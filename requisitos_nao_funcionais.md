@@ -33,7 +33,7 @@ Será utilizado o padrão de Internacionalização (**I18n**) na aplicação.
 O sistema deve utilizar ícones com imagens para facilitar a navegação para usuários principiantes.
 
 ## 6. Segurança
-### 6.1 (RNF005) Padrão de autenticação.
+### 6.1 (RNF006) Padrão de autenticação.
 O sistema deve ter autenticação e autorização através de usuários cadastrado no banco de dados com senhas criptografadas.
 O sistema vai utilizar o padrão de autenticação [Spring Security](https://projects.spring.io/spring-security/)
 
