@@ -6,33 +6,20 @@ A visão do sistema documenta o ambiente geral de processos desenvolvidos para o
 O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
 ## 2. Descrição do Problema  
-<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
 
-```
- O problema de **DESCREVER O PROBLEMA**  
- Afeta **OS INTERESSADOS AFETADOS PELO PROBLEMA**  
- e seu impacto é **QUAL É O IMPACTO DO PROBLEMA?**  
- e uma solução de sucesso seria **LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**  
-```
 
 ## 3. Definição das Partes Interessadas  
 
 ### Cliente  
-
- 1. **Nome**: _Nome do tipo da Parte Interessada_  
-   - **Descrição**: _Breve descrição da parte interessada_  
-   - **Responsabilidades**: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._   
-
- 2. **Nome**:  
-   - **Descrição**:  
+ 1. **Nome**: Moovin Plataforma de E-commerce  
+   - **Descrição**:Empresa com foco em desenvolvimento de plataforma de e-commerce   
    - **Responsabilidades**: 
 
 ### Time de Desenvolvimento
 
- 1. **Nome**: _Nome do tipo da Parte Interessada_  
-   - **Descrição**: _Breve descrição da parte interessada_  
-   - **Responsabilidades**: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, quem será responsável pelo gerenciamento do projeto, análise, desenvolvimento, etc_   
-
+ 1. **Nome**: Augusto Berwaldt
+   - **Descrição**: Aluno do curso de Analise e Desenvolvimento de Sistema do IFRS campus canoas.  
+   - **Responsabilidades**: Responsável por realizar a analise e o desenvolvimento do sistema.
 
 ## 4. Descrição do Produto  
 <sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
