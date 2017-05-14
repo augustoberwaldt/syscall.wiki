@@ -57,16 +57,19 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
     2. Descrição/Nome da Funcionalidade do sistema 1.2  
        - Atores Envolvidos:  
 
-### 2. Descrição da necessidade do usuário 2   
- - **Benefício**: Critico/Importante/Interessante  
- - **Funcionalidades**:  
-    1. Descrição/Nome da Funcionalidade do sistema 2.1  
-       - Atores Envolvidos:  
-    2. Descrição/Nome da Funcionalidade do sistema 2.2  
-       - Atores Envolvidos:  
+
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
-_Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
+### Hardware
+Computador desktop ou notebook com:
+
+Processador: Core i3 2.30 Ghz ou superior
+Tela de 14" ou acima com resolução a partir de 1024 x 768
+Memória RAM de 4GB
+HD a partir de 500GB
+Placa de vídeo integrada
+Placa de rede / wireless;
+
 
 ## 7. Restrições  
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
