@@ -52,4 +52,4 @@ Nenhum registro encontrado para essa busca (**Alerta**)
 ### MSG004:  
 Tem certeza que deseja excluir esse registro ? (**Confirmação**)
 ### MSG005:  
-Registro Excluído com sucesso (**Notificação**)
+Registro Excluído com sucesso ! (**Notificação**)
