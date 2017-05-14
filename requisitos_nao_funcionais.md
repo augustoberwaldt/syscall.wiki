@@ -13,10 +13,12 @@
 <sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
 
 ## Interfaces com Usuário
-<sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
+O padrão  de interface  adotado foi o padrão do template () , que utiliza-se de componentes do framework bootsrap
+
 
 ## Padrão de Navegação e Leiaute
-<sub> _Defina aqui como as grandes áreas do sistema devem se relacionar e se agrupar._ </sub>  
+O sistema será divido em 3 áreas menu lateral esquerdo, areá principal, e topo.
+A navegação das telas ficara localizada no menu lateral esquerdo. na areá principal ficara todo conteúdo da pagina navegada, na areá do topo ficara o botão de sair do sistema.
 
 ## Consistência das Interfaces com Usuário
 <sub> _Defina aqui como habilitar os usuários a predizer o que irá acontecer através da definição de controle de navegação, tamanhos e formatos das telas, locais para entrada e apresentação de dados, etc._ </sub>  
