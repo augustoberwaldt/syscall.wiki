@@ -35,14 +35,15 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
-### 1. Descrição da necessidade do usuário 1  
- - **Benefício**: Critico/Importante/Interessante  
+### 1. Gerenciar Chamados.
+ - **Benefício**: Importante
  - **Funcionalidades**:  
-    1. Descrição/Nome da Funcionalidade do sistema 1.1  
-       - Atores Envolvidos:  
-    2. Descrição/Nome da Funcionalidade do sistema 1.2  
-       - Atores Envolvidos:  
-
+    1. Cadastrar chamados no sistema, uma chamado seria  uma demanda que o cliente da empresa abre esse chamado pode ser do tipo erro ou melhoria.
+       - Atores : Operadores  
+    2. Editar chamados  o sistema deve permitir ser editado um chamado aberto pelo um operador da empresa ou da empresa que criou ele.
+       - Atores : Operadores  
+    3. Visualizar chamados 
+       - Atores : Operadores  
 
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
