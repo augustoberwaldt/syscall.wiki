@@ -48,5 +48,5 @@ Dados salvos com successo ! (**Notificação**)
 ### MSG002:  
 Erro  a o salvar os dados ! (**Error**)
 ### MSG003:  
-Nenhum registro encontrado para os para essa busca (**Alerta**)
+Nenhum registro encontrado para essa busca (**Alerta**)
 
