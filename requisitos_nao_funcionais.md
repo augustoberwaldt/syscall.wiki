@@ -24,11 +24,11 @@ A navegação das telas ficara localizada no menu lateral esquerdo. na areá pri
 
 
 
-## 4 Padrões
+## 4. Padrões
 ### 4.1 (RNF004) Padrão  de Internacionalização
 Será utilizado o padrão de Internacionalização (**I18n**) na aplicação.
 
-## 5 Segurança
+## 5. Segurança
 ### 5.1 (RNF005) Padrão de autenticação.
 O sistema deve ter autenticação e autorização através de usuários cadastrado no banco de dados com senhas criptografadas.
 O sistema vai utilizar o padrão de autenticação [Spring Security](https://projects.spring.io/spring-security/)
