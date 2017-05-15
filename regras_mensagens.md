@@ -5,7 +5,7 @@
 
 ### RNG001 - Cadastrar Operador. ([Cdu001](./CdU001-Gerenciar-Operadores))  
 
-O cadastro de Operador no sistema só pode ser feito pelo Operador Administrador sendo primeiro  administrador cadastrado diretamente no banco de dados.
+O cadastro de operador no sistema só pode ser feito pelo operador Administrador sendo primeiro  administrador cadastrado diretamente no banco de dados.
 
 ### RNG002 - Excluir Operador. ([Cdu001](./CdU001-Gerenciar-Operadores))  
  
