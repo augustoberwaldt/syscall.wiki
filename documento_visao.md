@@ -50,10 +50,20 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
  - **Funcionalidades**:  
     1. Cadastrar clientes no sistema.
        - Atores : Operadores  
-    2. Editar clientes  o sistema deve permitir editar cliente já cadastado.
+    2. Editar clientes  o sistema deve permitir editar cliente já cadastrados.
        - Atores : Operadores  
     3. Visualizar Clientes
-       - Atores : Operadores 
+       - Atores : Operadores
+
+### 3. Gerenciar Operadores.
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+    1. Cadastrar operadores no sistema.
+       - Atores : Administrador  
+    2. Editar operadores o sistema deve permitir editar operadores já cadastrados.
+       - Atores : Administrador  
+    3. Visualizar operadores
+       - Atores : Administrador  
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
 ### Hardware
