@@ -43,8 +43,17 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
     2. Editar chamados  o sistema deve permitir ser editado um chamado aberto pelo um operador da empresa ou da empresa que criou ele.
        - Atores : Operadores  
     3. Visualizar chamados 
+       - Atores : Operadores
+  
+### 2. Gerenciar Clientes.
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+    1. Cadastrar clientes no sistema.
        - Atores : Operadores  
-
+    2. Editar clientes  o sistema deve permitir editar cliente já cadastado.
+       - Atores : Operadores  
+    3. Visualizar Clientes
+       - Atores : Operadores 
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
 ### Hardware
