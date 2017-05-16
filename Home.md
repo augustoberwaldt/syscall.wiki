@@ -14,3 +14,4 @@
  - [CdU005 - Orçar Chamados](./CdU001-orcar-chamados) 
  - [CdU006 - Enviar Notificação](./CdU001-enviar-notificacao) 
  - [CdU007 - Visualizar Relatórios](./CdU001-enviar-relatorios) 
+ - [CdU008 - Gerenciar Logs](./CdU001-gerenciar-logs) 
