@@ -2,7 +2,7 @@
  - [Documento de Visão](./documento_visao)
  - [Glossário](./glossario)
  - [Diagramas](https://github.com/augustoberwaldt/syscall/blob/master/diagramas/syscall.asta)
- - [Modelo ER]()
+ - [Diagrama ER]()
  - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
  - [Requisitos Não Funcionais](./requisitos_nao_funcionais)
 
