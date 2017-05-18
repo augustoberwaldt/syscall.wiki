@@ -3,7 +3,7 @@
 
 ## 1. Suportabilidade
 ### 1.1 (RNF001) Navegadores
-O sistema deve ser compatível com os seguintes navegadores: Google Chrome, versão 58.0.3029.81 e Mozilla Firefox versão 53.0.2.
+O sistema deve ser compatível com os seguintes navegadores: Google Chrome, versão 58.0.* e Mozilla Firefox versão 53.0.*
 
 ## 2. Interfaces com Usuário
 ### 2.1 (RNF002) Padrão  de interface
