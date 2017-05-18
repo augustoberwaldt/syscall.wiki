@@ -36,7 +36,7 @@ O sistema vai utilizar o padrão de autenticação [Spring Security](https://pro
 
 O sistema deve ter testes funcionais com Selenium com cobertura de todos os fluxos, regras e mensagens e testes Unitários com JUnit com cobertura de 90% do código em todas as camadas.
 
-#8. Hospedagem
+# 8. Hospedagem
 
 ### 8.1 (RNF08) Implantação no Heroku
 
