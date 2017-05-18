@@ -23,7 +23,7 @@ Será utilizado o padrão de Internacionalização (**I18n**) na aplicação, pa
 
 ## 5. Consistência das Interfaces com Usuário
 ### 5.1 (RNF005) Recursos 
-O sistema deve utilizar ícones com imagens para facilitar a navegação para usuários principiantes.
+O sistema deve utilizar ícones com imagens para facilitar a navegação , o padrão  de icone adotado foi o [Fonts awesome ](http://fontawesome.io/).
 
 ## 6. Segurança
 ### 6.1 (RNF006) Padrão de autenticação.
