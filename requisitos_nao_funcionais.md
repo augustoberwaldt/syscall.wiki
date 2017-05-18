@@ -19,7 +19,7 @@ A navegação das telas ficara localizada no menu lateral esquerdo. na área pri
 
 ## 4. Padrões
 ### 4.1 (RNF004) Padrão  de Internacionalização
-Será utilizado o padrão de Internacionalização (**I18n**) na aplicação.
+Será utilizado o padrão de Internacionalização (**I18n**) na aplicação, para realizar a tradução de idiomas do sitema de português para inglês.
 
 ## 5. Consistência das Interfaces com Usuário
 ### 5.1 (RNF005) Recursos 
