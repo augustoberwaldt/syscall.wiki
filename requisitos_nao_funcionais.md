@@ -7,7 +7,7 @@ O sistema deve ser compatível com os seguintes navegadores: Google Chrome, vers
 
 ## 2. Interfaces com Usuário
 ### 2.1 (RNF002) Padrão  de interface
-O padrão  de interface  adotado foi o padrão do template [Dashgum](http://blacktie.co/2014/07/dashgum-free-dashboard/) , que utiliza-se de componentes do framework [Bootstrap](http://getbootstrap.com/).
+O padrão  de interface  adotado foi o padrão do template [Dashgum](http://blacktie.co/2014/07/dashgum-free-dashboard/) , 
 
 
 ## 3. Padrão de Navegação e Leiaute
