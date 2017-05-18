@@ -32,12 +32,12 @@ O sistema vai utilizar o padrão de autenticação [Spring Security](https://pro
 
 ## 7. Testabilidade
 
-### 7.1 (RNF05) Testes com Selenium e JUnit
+### 7.1 (RNF07) Testes com Selenium e JUnit
 
 O sistema deve ter testes funcionais com Selenium com cobertura de todos os fluxos, regras e mensagens e testes Unitários com JUnit com cobertura de 90% do código em todas as camadas.
 
 #8. Hospedagem
 
-### 8.1 (RNF04) Implantação no Heroku
+### 8.1 (RNF08) Implantação no Heroku
 
 O sistema deve ter implementação utilizando a plataforma de serviço [SaaS](https://pt.wikipedia.org/wiki/Software_como_servi%C3%A7o) em nuvem  com o provedor Heroku.
