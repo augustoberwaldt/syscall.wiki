@@ -30,3 +30,8 @@ O sistema deve utilizar ícones com imagens para facilitar a navegação para us
 O sistema deve ter autenticação e autorização através de usuários cadastrado no banco de dados com senhas criptografadas.
 O sistema vai utilizar o padrão de autenticação [Spring Security](https://projects.spring.io/spring-security/)
 
+## 7. Testabilidade
+
+### 7.1 (RNF05) Testes com Selenium e JUnit
+
+O sistema deve ter testes funcionais com Selenium com cobertura de todos os fluxos, regras e mensagens e testes Unitários com JUnit com cobertura de 90% do código em todas as camadas.
