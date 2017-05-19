@@ -7,11 +7,14 @@
  - *Primário*: Administrador  
 
 ## Fluxo Principal de Eventos:
-P1. O ator solicita cadastrar Novo operador no Sistema.  
-P2. O sistema apresenta tela de cadastro de operador  . ([IV001](http://syscall.herokuapp.com/prototypes/usuario_cadastrar.html), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
-P3. O ator preenche os campos do formulário.     
-P4. Ator clica no botão salvar.    
-P5. Sistema mostra mensagem de cadastrado com sucesso.
+P1. O ator se loga no sistema.  
+P2. O sistema apresenta tela inicial do sistema ([IV001](http://syscall.herokuapp.com/prototypes/index.html).  
+P3. O ator seleciona no menu opção e Listagem ou cadastro de Operador. 
+P4 . Ator  cadastra Operador . [A1](./)     
+P5. O sistema mostra  tela de listagem de operadores ([IV001](http://syscall.herokuapp.com/prototypes/usuarios.html). 
+P6. O ator seleciona editar um operador[A2](./).
+P7. O ator seleciona deletar um operador[A3](./). 
+P8. O ator  preenche campos de pesquisa e clica em buscar[A4](./). 
 
 ## Fluxos Alternativos:  
 
