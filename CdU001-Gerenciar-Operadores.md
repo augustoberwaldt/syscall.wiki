@@ -9,7 +9,7 @@
 ## Fluxo Principal de Eventos:
 P1. O ator se loga no sistema.  
 P2. O sistema apresenta tela inicial do sistema [IV001](http://syscall.herokuapp.com/prototypes/index.html).  
-P3. O ator seleciona no menu opção e Listagem ou cadastro de Operador.     
+P3. O ator seleciona no menu há opção de Listagem ou cadastrar  Operador.     
 P4 . Ator  cadastra Operador . [A1](./)        
 P5. O sistema mostra  tela de listagem de operadores ([IV001](http://syscall.herokuapp.com/prototypes/usuarios.html)).     
 P6. O ator seleciona editar um operador ([A2](./)).    
