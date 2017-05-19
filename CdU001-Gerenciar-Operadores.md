@@ -20,10 +20,35 @@ P8. O ator  preenche campos de pesquisa e clica em buscar ([A4](./)).
 
 <a name="a1"/>    
 
-### A1 Voltar para tela de listagem de operadores  
+### A1 Cadastrar Operador  
+A1.1. Ator seleciona no menu opção de cadastro.  
+A1.2. O sistema mostra formulário de cadastro de operador.  
+A1.3. Ator preenche dados do formulário .
+A1.3. Ator clica em salvar .
+A1.4. Sistema retorna mensagem [MSG001](./regras_mensagens#msg001).
+
+<a name="a2"/>    
+
+### A2 Voltar para tela de listagem de operadores  
 A1.1. Passo do fluxo alternativo.  
 A1.2. Passo do fluxo alternativo.  
-A1.3. Passo do fluxo alternativo.  
+A1.3. Passo do fluxo alternativo.
+
+
+<a name="a3"/>    
+
+### A3 Voltar para tela de listagem de operadores  
+A1.1. Passo do fluxo alternativo.  
+A1.2. Passo do fluxo alternativo.  
+A1.3. Passo do fluxo alternativo.
+
+<a name="a4"/>    
+
+### A4 Voltar para tela de listagem de operadores  
+A1.1. Passo do fluxo alternativo.  
+A1.2. Passo do fluxo alternativo.  
+A1.3. Passo do fluxo alternativo.
+  
 
 ## Fluxos de Exceção:  
 
