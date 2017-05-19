@@ -55,18 +55,18 @@ Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notific
 ### MSG001:  
 Dados salvos com successo ! (**Notificação**)  
 
-<a name="msg002"/> 
-### MSG002:  
-Erro  a o salvar os dados ! (**Error**)
+<a name="msg002"/>        
+### MSG002:         
+Erro  a o salvar os dados ! (**Error**)    
 
-<a name="msg003"/>
+<a name="msg003"/>     
 ### MSG003:  
 Nenhum registro encontrado para essa busca (**Alerta**)
 
-<a name="msg003"/>
-### MSG004:  
-Tem certeza que deseja excluir esse registro ? (**Confirmação**)
+<a name="msg003"/>     
+### MSG004:       
+Tem certeza que deseja excluir esse registro ? (**Confirmação**)    
 
-<a name="msg005"/>
+<a name="msg005"/>   
 ### MSG005:  
 Registro Excluído com sucesso ! (**Notificação**)
