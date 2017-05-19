@@ -38,7 +38,7 @@ A1.3. Passo do fluxo alternativo.
 <a name="a3"/>    
 
 ### A3 Deletar Operador 
-A1.1. Ator seleciona operador a excluir.  
+A1.1. Ator seleciona operador para excluir.  
 A1.2. Ator clica no botão de deletar.  
 A1.3. Sistema mostra alerta de confirmação ([MSG004](./regras_mensagens#msg005)).      
 A1.4. Ator confirma a  exclusão.    
@@ -46,10 +46,11 @@ A1.5. Sistema mostra mensagem de notificação ([MSG005](./regras_mensagens#msg0
 
 <a name="a4"/>    
 
-### A4 Buscar Operador na Listagem   
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.  
-A1.3. Passo do fluxo alternativo.
+### A4 Buscar Operador na Listagem       
+A1.1. Ator seleciona  o filtro.      
+A1.2. Ator preenche o filtro.       
+A1.3. Ator clica me buscar .       
+A1.4. Sistema exibe resultado da busca .
   
 
 ## Fluxos de Exceção:  
