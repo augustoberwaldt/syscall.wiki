@@ -29,7 +29,7 @@ A1.4. Sistema retorna mensagem [MSG001](./regras_mensagens#msg001).
 
 <a name="a2"/>    
 
-### A2 Voltar para tela de listagem de operadores  
+### A2 Editar Operador 
 A1.1. Passo do fluxo alternativo.  
 A1.2. Passo do fluxo alternativo.  
 A1.3. Passo do fluxo alternativo.
@@ -37,14 +37,14 @@ A1.3. Passo do fluxo alternativo.
 
 <a name="a3"/>    
 
-### A3 Voltar para tela de listagem de operadores  
+### A3 Deletar Operador 
 A1.1. Passo do fluxo alternativo.  
 A1.2. Passo do fluxo alternativo.  
 A1.3. Passo do fluxo alternativo.
 
 <a name="a4"/>    
 
-### A4 Voltar para tela de listagem de operadores  
+### A4 Buscar Operador na Listagem   
 A1.1. Passo do fluxo alternativo.  
 A1.2. Passo do fluxo alternativo.  
 A1.3. Passo do fluxo alternativo.
