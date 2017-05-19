@@ -3,7 +3,7 @@
  - [Glossário](./glossario)
  - [Diagramas](https://github.com/augustoberwaldt/syscall/blob/master/diagramas/syscall.asta)
  - [Diagrama ER]()
- - [Prototipos](http://syscall.herokuapp.com/prototypes/login.html)
+ - [Protótipos](http://syscall.herokuapp.com/prototypes/login.html)
  - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
  - [Requisitos Não Funcionais](./requisitos_nao_funcionais)
 
