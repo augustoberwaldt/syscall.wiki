@@ -23,8 +23,8 @@ P8. O ator  preenche campos de pesquisa e clica em buscar ([A4](./)).
 ### A1 Cadastrar Operador  
 A1.1. Ator seleciona no menu opção de cadastro.  
 A1.2. O sistema mostra formulário de cadastro de operador.  
-A1.3. Ator preenche dados do formulário .
-A1.3. Ator clica em salvar .     
+A1.3. Ator preenche dados do formulário .    
+A1.3. Ator clica em salvar .          
 A1.4. Sistema retorna mensagem [MSG001](./regras_mensagens#msg001).
 
 <a name="a2"/>    
