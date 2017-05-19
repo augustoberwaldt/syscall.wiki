@@ -40,7 +40,7 @@ A1.3. Passo do fluxo alternativo.
 ### A3 Deletar Operador 
 A1.1. Ator seleciona operador a excluir.  
 A1.2. Ator clica no botão de deletar.  
-A1.3. Sistema mostra alerta de confirmação ([MSG004](./regras_mensagens#msg005)).
+A1.3. Sistema mostra alerta de confirmação ([MSG004](./regras_mensagens#msg005)).      
 A1.4. Ator confirma a  exclusão.    
 A1.5. Sistema mostra mensagem de notificação ([MSG005](./regras_mensagens#msg005)).
 
