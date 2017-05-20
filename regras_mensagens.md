@@ -52,21 +52,25 @@ Na listagem de operadores caso retorne mais de 30 resultados, deve ter paginaç�
 
 Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
 <a name="msg001"/> 
-### MSG001:  
-Dados salvos com successo ! (**Notificação**)           
+### MSG001:          
+Dados salvos com successo ! (**Notificação**)               
 
-<a name="msg002"/>                 
+<a name="msg002"/>    
+                    
 ### MSG002:                
 Erro  a o salvar os dados ! (**Error**)    
 
 <a name="msg003"/>     
+
 ### MSG003:  
 Nenhum registro encontrado para essa busca (**Alerta**)
 
-<a name="msg003"/>     
+<a name="msg004"/>     
+
 ### MSG004:       
 Tem certeza que deseja excluir esse registro ? (**Confirmação**)    
 
 <a name="msg005"/>   
+
 ### MSG005:  
 Registro Excluído com sucesso ! (**Notificação**)
