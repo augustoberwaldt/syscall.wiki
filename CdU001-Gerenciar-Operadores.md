@@ -11,7 +11,7 @@ P1. O ator se loga no sistema.
 P2. O sistema apresenta tela inicial do sistema [IV001](http://syscall.herokuapp.com/prototypes/index.html).  
 P3. O ator seleciona no menu há opção Operadores.     
 P4. O sistema mostra  tela de listagem de operadores ([IV001](http://syscall.herokuapp.com/prototypes/usuarios.html)).     
-P5. O ator clica no botão de cadastra . [A1](./)        
+P5. O ator clica no botão de cadastra  ([A1](./)).        
 P6. O ator clica para editar um operador ([A2](./)).    
 P7. O ator clica para  deletar um operador ([A3](./)).     
 P8. O ator  preenche campos de pesquisa e clica em buscar ([A4](./)). 
