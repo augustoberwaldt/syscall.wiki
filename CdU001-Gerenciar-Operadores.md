@@ -57,7 +57,7 @@ A1.4. Sistema exibe resultado da busca .
 
 <a name="e1"/>
 
-### E1. Título do fluxo.  
-E1.1. Passo do fluxo.  
-E1.2. Passo do fluxo.  
-E1.3. Passo do fluxo.  
+### E1. Falha na comunicação a o persistir dados no banco de dados.  
+E1.1. A qualquer momento após A1 , o sistema pode não salvar o operador  por falha na comunicação com o banco de dados.     
+E1.2. O sistema apresenta uma tela com a mensagem (MSG0004).      
+E1.3. O fluxo se encerra.      
