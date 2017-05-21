@@ -53,7 +53,7 @@ Na listagem de operadores caso retorne mais de 30 resultados, deve ter paginaç�
 Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
 <a name="msg001"/> 
 ### MSG001:          
-Dados salvos com successo ! (**Notificação**)               
+Successo. Dados salvos com successo !(**Notificação**)               
 
 <a name="msg002"/>    
                     
