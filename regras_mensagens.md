@@ -22,7 +22,7 @@ Listagem de operadores deve ser ordenado por Nome de operador.
  
 ### RNG005 - Filtro de Listagem de Operadores . ([Cdu001](./CdU001-Gerenciar-Operadores))  
  
-Na listagem de operadores deve haver filtros  pelos campos de Email e Status.
+Na listagem de operadores deve haver filtros  pelos campos de Email e Cliente.
 
 ### RNG006 - Cadastro de Operadores . ([Cdu001](./CdU001-Gerenciar-Operadores))  
  
