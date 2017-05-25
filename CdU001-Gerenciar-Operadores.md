@@ -29,7 +29,7 @@ A1.4. Sistema retorna mensagem [MSG001](./regras_mensagens#msg001).
 <a name="a2"/>    
 
 ### A2 Editar Operador 
-A1.1. O sistema mostra formulário de cadastro de operador com campos preenchidos.    
+A1.1. O sistema mostra formulário de cadastro de operador com campos preenchidos ([IV004](http://syscall.herokuapp.com/prototypes/usuario_editar.html)).    
 A1.2. Ator altera os  campos do formulário .    
 A1.3. Ator clica em salvar.       
 A1.4. Sistema retorna mensagem [MSG001](./regras_mensagens#msg001).
