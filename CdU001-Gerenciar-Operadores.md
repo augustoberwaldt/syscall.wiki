@@ -50,7 +50,7 @@ A1.5. Sistema mostra mensagem de notificação ([MSG005](./regras_mensagens#msg0
 A1.1. Ator seleciona  o filtro.      
 A1.2. Ator preenche o filtro.       
 A1.3. Ator clica em buscar .       
-A1.4. Sistema exibe resultado da busca .
+A1.4. Sistema exibe resultado da busca ([IV005](http://syscall.herokuapp.com/prototypes/usuarios_busca_sem_resultado.html) , [RNG005](./regras_mensagens#rng005)) .
   
 
 ## Fluxos de Exceção:  
