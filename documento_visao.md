@@ -15,7 +15,8 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 ### Cliente  
  1. **Nome**: Moovin Plataforma de E-commerce .   
    - **Descrição**: Empresa com foco em desenvolvimento de plataforma de e-commerce   
-   - **Responsabilidades**:  Empresa será responsável por fornecer as informações necessárias para o desenvolvimento da solução , bem como acompanhar o desenvolvimento da solução proposta por esse documento. 
+   - **Responsabilidades**:  Alexandre Sordi será responsável por fornecer as informações necessárias para o desenvolvimento da solução , bem como acompanhar o desenvolvimento da solução proposta por esse documento. Gestor de Projeto Paulo Henrique vai acompanhar os requisito solicitados
+ 
 
 ### Time de Desenvolvimento
 
