@@ -1,6 +1,7 @@
 # CdU001 - Gerenciar Operadores
 
-**Resumo**: Esse caso de uso tem por objetivo gerenciar  os operadores do Sistema.  
+**Resumo**: Esse caso de uso tem por objetivo gerenciar  os operadores do Sistema.Desde a criação
+edição e exclusão do usuario no sistema syscall.   
 **Tipo**: Concreto
 
 **Atores**:  
